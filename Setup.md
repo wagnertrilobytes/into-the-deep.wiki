@@ -17,4 +17,4 @@
 - Press the Play button (green triangle) next to the words "TeamCode" in the top right.
 - Allow it to finish installation.
   - Sometimes, the robot will seem to turn on, but this only happens before you see the "Installation finished in (time)" message.
-- You're done. If you wanna make runtime changes, see [Sloth Load](Sloth%20Load.md).
+- You're done. If you wanna make runtime changes, see [Sloth Load](https://github.com/wagnertrilobytes/into-the-deep/wiki/Sloth-Load).
